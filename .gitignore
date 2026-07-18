@@ -1,0 +1,21 @@
+# Emotion Recognition from Speech — .gitignore
+
+# Dataset (large binary files)
+data/ravdess/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
