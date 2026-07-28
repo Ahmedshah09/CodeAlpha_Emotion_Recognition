@@ -25,6 +25,7 @@ emotion-recognition-project/
 │   ├── preprocessing.py      # Feature extraction + dataset builder
 │   ├── train.py              # CNN model definition + training
 │   └── evaluate.py           # Metrics + evaluation charts
+├── demo.py                   # Gradio web interface for testing
 ├── requirements.txt
 └── README.md
 ```
@@ -72,11 +73,20 @@ pip install -r requirements.txt
 
 ## Usage
 
-**Option A — Run the notebook:**
+**Option A — Run the web demo (Interactive):**
+
+Run the Gradio web interface to test the model using your microphone or by uploading a `.wav` file:
+
+```bash
+python demo.py
+```
+Then open the local URL provided (e.g., `http://127.0.0.1:7860`) in your browser.
+
+**Option B — Run the notebook:**
 
 Open `notebooks/Emotion_Recognition.ipynb` and run all cells.
 
-**Option B — Run as scripts:**
+**Option C — Run as scripts:**
 
 ```bash
 cd src
